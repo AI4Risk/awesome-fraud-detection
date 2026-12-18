@@ -73,6 +73,10 @@ A growing collection of research papers, code, and datasets for fraud detection.
 
   *Cooper Lin, Yanting Zhang, Maohao Ran, Wei Xue, Hongwei Fan, Yibo Xu, Zhenglin Wan, Sirui Han, Yike Guo, Jun Song.*
 
+- **Fraud Decision Lab: A Reproducible Benchmark of AI Decision Models vs XGBoost for Payment-Fraud Ranking (Zenodo 2026)** [[Report]](https://doi.org/10.5281/zenodo.24246952) | [[Code]](https://github.com/SmartMobileHouse/fraud-decision-lab)
+
+  *Jerzy Pietruszewski.*
+
 - **OCR-APT: Reconstructing APT Stories from Audit Logs using Subgraph Anomaly Detection and LLMs (CCS 2025)** [[Paper]](https://dl.acm.org/doi/epdf/10.1145/3719027.3765219)
 
   *Aly, Ahmed and Mansour, Essam and Youssef, Amr.*
