@@ -590,6 +590,14 @@ A growing collection of research papers, code, and datasets for fraud detection.
   *Yuan Li, Yiheng Sun, and Noshir Contractor*
 
 
+
+
+<a id="open-source-tools"></a> 
+
+## 🛠️ Open-Source Tools
+
+- **fraud-eval** [[Code]](https://github.com/RishabhPande/fraud-eval) - Toolkit for evaluating fraud detectors under selective and delayed labels, with counterfactual estimators and attack packs for LLM-based detectors. Pure Python, MIT.
+
 <a id="datasets"></a>
 
 ## 🗃️ Datasets
